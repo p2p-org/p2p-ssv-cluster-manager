@@ -7,13 +7,13 @@ on:
 
 jobs:
   sast:
-    uses: p2p-org/security-workflows/.github/workflows/sast.yaml@712d21de07f08789716c8fd6769e9ebcae9c1550 # main
+    uses: p2p-org/security-workflows/.github/workflows/sast.yaml@d592fae869cb7139db708b9e94422db9b3d929e2 # main
     secrets: inherit
   sca:
-    uses: p2p-org/security-workflows/.github/workflows/sca.yaml@712d21de07f08789716c8fd6769e9ebcae9c1550 # main
+    uses: p2p-org/security-workflows/.github/workflows/sca.yaml@d592fae869cb7139db708b9e94422db9b3d929e2 # main
     secrets: inherit
   docker-scan:
-    uses: p2p-org/security-workflows/.github/workflows/docker-scan.yaml@712d21de07f08789716c8fd6769e9ebcae9c1550 # main
+    uses: p2p-org/security-workflows/.github/workflows/docker-scan.yaml@d592fae869cb7139db708b9e94422db9b3d929e2 # main
     secrets: inherit
     with:
       image_name: ${{ github.repository }}
